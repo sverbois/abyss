@@ -12,7 +12,7 @@ start: ## Start Zope instance
 
 .PHONY: clean
 clean: ## Clean development environment
-	rm -rf .venv bin develop-eggs eggs include lib parts .installed.cfg pyvenv.cfg
+	rm -rf .venv bin develop-eggs eggs include lib parts .installed.cfg .mr.developer.cfg pyvenv.cfg
 
 .venv/bin/buildout:
 	uv venv
