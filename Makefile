@@ -16,4 +16,4 @@ clean: ## Clean development environment
 
 .venv/bin/buildout:
 	uv venv
-	uv pip install -r https://dist.plone.org/release/6.1.5/requirements.txt
+	uv pip install -r https://dist.plone.org/release/6.1.7/requirements.txt
