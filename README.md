@@ -7,7 +7,7 @@ Plone 6.1 Classic Product for https://abyss-uwe-benelux.com/ web site.
     git clone https://github.com/sverbois/abyss.git
     cd abyss
     python3.12 -m venv .
-    ./bin/pip install -r https://dist.plone.org/release/6.1.5/requirements.txt
+    ./bin/pip install -r https://dist.plone.org/release/6.1.7/requirements.txt
     ./bin/buildout
 
 ## Development installation
